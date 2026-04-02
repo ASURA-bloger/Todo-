@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.container {
+    width: 420px;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* INPUT */
+input {
+    width: 65%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+button {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: #3b82f6;
+    color: white;
+    margin-left: 5px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+/* LIST */
+ul {
+    margin-top: 20px;
+    padding: 0;
+}
+
+li {
+    list-style: none;
+    background: #334155;
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: 0.2s;
+    animation: fadeIn 0.2s ease;
+}
+
+li:hover {
+    transform: scale(1.02);
+}
+
+/* TEXT */
+span {
+    flex: 1;
+    cursor: pointer;
+}
+
+.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* ACTIONS */
+.actions button {
+    margin-left: 5px;
+    background: #ef4444;
+}
+
+.actions button:first-child {
+    background: #f59e0b;
+}
+
+/* CATEGORY */
+small {
+    margin-right: 10px;
+    opacity: 0.6;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ===== MOBILE ADAPTIVE ===== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding-top: 20px;
+    }
+
+    .container {
+        width: 95%;
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    /* INPUT BLOCK */
+    input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    button {
+        width: 100%;
+        margin-left: 0;
+        margin-top: 8px;
+    }
+
+    /* LIST ITEMS */
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .actions {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .actions button {
+        width: 48%;
+    }
+
+    small {
+        font-size: 12px;
+    }
+}
